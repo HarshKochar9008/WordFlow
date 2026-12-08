@@ -4,8 +4,8 @@
   "description": "WordFlow - Text Processing Tool with Firebase Authentication",
   "main": "server.js",
   "scripts": {
-    "start": "node initiate && node server.js",
-    "dev": "node initiate && node server.js"
+    "start": "node initiate && node initiate && node server.js",
+    "dev": "node initiate && node initiate && node server.js"
   },
   "keywords": [
     "text-processing",
